@@ -1,7 +1,7 @@
 # Lab 2 Report: Uncovering Version Control Systems, SDLC Tools, and Agile Methodologies
 
 Course: Software Engineering  
-Group Members: besufikad asegid(besugssgid@gmail.com)
+Group Members: besufikad asegid (besugssgid@gmail.com)
 Organization: kua-University  
 Date: December 29, 2026  
 
