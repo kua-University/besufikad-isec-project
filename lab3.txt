@@ -1,3 +1,47 @@
-function sayHello(name) {
-    console.log("Hello, " + name);
-}
+Lab 3: Conducting a Mock Agile Sprint
+Project: Simple e-commerce website
+
+Group members: Besufikad Asegid, Babtist John, Alferid Mohammed, Ammar Mohammed
+
+1. User Stories
+1. As a customer, I want to create an account, so that I can save my preferences.
+2. As a customer, I want to log in, so that I can access my account securely.
+3. As a customer, I want to view a list of products, so that I can see what is available.
+4. As a customer, I want to search for products by name, so that I can quickly find what I need.
+5. As a customer, I want to add items to my cart, so that I can review them before checkout.
+6. As a customer, I want to place an order, so that I can buy the items in my cart.
+7. As a customer, I want to receive an order confirmation, so that I know my order was successful.
+
+2. Priority (MoSCoW)
+Must have: stories 1, 2, 3, 5 and 6
+Should have: stories 4 and 7
+Could have: none
+Won't have (this sprint): online reviews, wishlist
+
+3. Task Breakdown
+Story 1: design signup form; validate on server; save user to database; test signup
+Story 2: design login form; check email and password; test login
+Story 3: design product page; load products from database; test product list
+Story 4: add search box; write search query; test search
+Story 5: add "Add to cart" button; store cart items; show cart; test cart
+Story 6: design checkout page; save order to database; test ordering
+Story 7: create confirmation page; show order number; test confirmation
+
+4. Estimates and Assignment
+Story 1 (Create account): 5 points - Besufikad Asegid
+Story 2 (Log in): 3 points - Besufikad Asegid
+Story 3 (View products): 5 points - Babtist John
+Story 4 (Search products): 3 points - Babtist John
+Story 5 (Add to cart): 5 points - Alferid Mohammed
+Story 6 (Place order): 8 points - Ammar Mohammed
+Story 7 (Order confirmation): 2 points - Alferid Mohammed
+Total: 31 points
+
+5. Sprint Review
+We prepared our prioritized user stories, task breakdown and sprint board.
+Challenges: estimating story points and dividing the work fairly.
+
+6. Sprint Retrospective
+What went well: we wrote clear user stories and set priorities.
+What could be improved: discuss estimates and tasks together as a team.
+Action items: meet before the next sprint and update the board daily.
